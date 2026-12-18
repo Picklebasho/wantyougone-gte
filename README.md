@@ -6,7 +6,7 @@ This should work with most terminals that properly implement Sixels. Konsole has
 ![Screenshot](media/screenshot.png)
 
 ## Status:
-Just forked. Need to get started.
+Added audio and finished lyrics. Credits about 1/8 done.
 
 
 ## How to run

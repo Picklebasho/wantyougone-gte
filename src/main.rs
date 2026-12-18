@@ -74,7 +74,7 @@ macro_rules! load_typed_lines_from_csv {
 use rodio::{Decoder, OutputStream, Sink};
 fn main() -> io::Result<()> {
     let (_stream, stream_handle) = OutputStream::try_default().unwrap();
-    let audio_data = include_bytes!("../assets/audio.flac");
+    let audio_data = include_bytes!("../want you gone gte.flac");
     let cursor = std::io::Cursor::new(audio_data);
     let sink = Sink::try_new(&stream_handle).unwrap();
     sink.pause();
